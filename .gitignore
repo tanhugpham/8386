@@ -129,3 +129,12 @@ dmypy.json
 .pyre/
 
 .DS_Store
+
+.env
+.env.local
+.venv
+.next
+node_modules
+.vscode
+dist
+build
