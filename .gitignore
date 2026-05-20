@@ -182,3 +182,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 >>>>>>> 0313fc854da75cc9f9c8c7c43003872191cfe2a8
+.env
+.env.local
+.venv
+.next
+node_modules
+.vscode
+dist
+build
+*.exe
